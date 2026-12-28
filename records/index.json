@@ -1,6 +1,6 @@
 {
   "schema_version": "aaif-aad-records-index/0.1",
-  "updated_at": "2026-12-25",
+  "updated_at": "2026-12-28",
   "maintainer": "Vlad Kostitsyn / Alakris",
   "rule": "The maintainer checks shape, completeness, the reason-code rule and the residual rule, and does not judge conformance. The maintainer does not check their own implementation's records; a different named participant does, and the entry states who.",
   "entries": [
@@ -59,9 +59,10 @@
       "path": "records/homo-universalis/case-1.json",
       "sha256": "22c6818e9a5fecb38db98303f608213579fe2c9c6cac1b6b15536f9d101a0d56",
       "source": "https://github.com/aaif/wg-identity-and-trust/issues/22#issuecomment-8071535593",
-      "state": "pending_author_confirmation",
+      "state": "confirmed",
       "validated_against": "aaif-aad-case-record/0.3.1",
-      "checked_by": "Pending maintainer review (submitted by implementation author David Porto Baraldes / @Cheliot; underlying Python modules independently executed 9/9 across Python 3.11-3.13 by @CoreryBlack in #22 comment 7917978649)."
+      "checked_by": "Vlad Kostitsyn / Alakris: shape, completeness, residual rule. Results not re-run; the implementation author ran the experiment.",
+      "note": "Added by PR #1 (Cheliot); reviewed and merged 28 Dec 2026. File and evidence digests recomputed and matched."
     },
     {
       "id": "homo-universalis-case-5-2026-12-25",
@@ -73,9 +74,10 @@
       "path": "records/homo-universalis/case-5.json",
       "sha256": "f3c2f246204c0df946a2ae11ae262921d36c3d85845af22fb2ba60111c8ef040",
       "source": "https://github.com/aaif/wg-identity-and-trust/issues/22#issuecomment-8071535593",
-      "state": "pending_author_confirmation",
+      "state": "confirmed",
       "validated_against": "aaif-aad-case-record/0.3.1",
-      "checked_by": "Pending maintainer review (submitted by implementation author David Porto Baraldes / @Cheliot)."
+      "checked_by": "Vlad Kostitsyn / Alakris: shape, completeness, residual rule. Results not re-run; the implementation author ran the experiment.",
+      "note": "Added by PR #1 (Cheliot); reviewed and merged 28 Dec 2026. File and evidence digests recomputed and matched."
     },
     {
       "id": "homo-universalis-statement-case-3b-hora-tai-2026-12-25",
@@ -87,9 +89,10 @@
       "path": "records/homo-universalis/statement-case-3b-ordering-hold-hora-tai.json",
       "sha256": "edff3bd8b6d52709d30713201f3b356d9fc746c4ee3e20e9296b9dfeacc6c85a",
       "source": "https://github.com/aaif/wg-identity-and-trust/issues/22#issuecomment-8071535593",
-      "state": "pending_author_confirmation",
+      "state": "confirmed",
       "validated_against": "aaif-aad-case-record/0.3.1",
-      "checked_by": "Pending maintainer review (submitted by implementation author David Porto Baraldes / @Cheliot)."
+      "checked_by": "Vlad Kostitsyn / Alakris: shape, completeness, residual rule. Results not re-run.",
+      "note": "Added by PR #1 (Cheliot); reviewed and merged 28 Dec 2026. File and evidence digests recomputed and matched."
     }
   ]
 }

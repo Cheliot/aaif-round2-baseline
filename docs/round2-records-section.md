@@ -42,16 +42,17 @@ for MintID, Proofable and Radiolaria OS):
 | `python3 schema/validate_records.py --dir records/` | `9f81222` (0.3) | 11/11 valid |
 | the same | `f70a5f6` (0.2.1) | 11/11 valid |
 | the same | `cf4ab1f` (0.2) | 8/11, the three failures all on the `start_event` requirement |
-| `python3 scripts/check_index.py` | 0.3.1 | 3 entries, 3 record files, digests match |
+| `python3 scripts/check_index.py` | 0.3.1 | 6 entries, 6 record files, digests match |
 
 All 11 record files match their `MANIFEST.sha256` digests. The three 0.2 failures are
 `mintid-case-4`, `radiolaria_os-case-1` and `radiolaria_os-case-3`; 0.2.1 fixed the schema,
 not the records, and no record changed.
 
-The index has three entries: Prism ID's declared session lifetime (a statement written from outside the
+The index has six entries: Prism ID's declared session lifetime (a statement written from outside the
 implementations under test, confirmed by its author on 17 December), AL.Next's case 3a probe bundle
-(eleven component observations, `author_operated`), and AL.Next's case 2 two-request readback
-(`author_operated`; revision pins the base only, on the author's disclosure).
+(eleven component observations, `author_operated`), AL.Next's case 2 two-request readback
+(`author_operated`; revision pins the base only, on the author's disclosure), and Homo Universalis: case 1,
+case 5 and a Case 3b ordering-hold statement (`author_operated`, merged 28 December).
 
 ## Our own contribution, and its label
 
